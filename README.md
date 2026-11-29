@@ -127,7 +127,10 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 - `main.ts` — entrypoint: copies `entry.png` to the output dir.
 - `entry.png` — the front page (1024×1024 PNG).
-- `render.py` — the Pillow program that drew `entry.png` from the story
-  list (build source; the lead illustration it crops lives in `../work/`).
 - `LICENSE` — MIT.
 - `.makefun/owner.json` — payout wallet claim.
+
+The Pillow program that drew `entry.png` (`render.py`) is build
+source kept in the build work directory, not shipped in this repo:
+the entrypoint copies the finished page, so the graded run needs
+nothing but `entry.png` beside it.
